@@ -1,0 +1,65 @@
+<resources>
+    <string name="app_name">قص النغمات</string>
+    <string name="app_subtitle">استوديو النغمات السماوي</string>
+    <string name="developer_credit">تصميم وتطوير: سامي القادري ٧٧٧٤٨٤١٦٠</string>
+
+    <!-- Home / File Picker -->
+    <string name="home_pick_title">اختر ملف MP3 من الهاتف</string>
+    <string name="home_pick_subtitle">حدد مقطعاً صوتياً من ذاكرة الهاتف لقصه بدقة بالثواني</string>
+    <string name="home_browse_button">تصفح ملفات الهاتف</string>
+    <string name="home_files_section_title">الملفات الصوتية على الهاتف</string>
+    <string name="home_saved_shortcut">النغمات المحفوظة</string>
+    <string name="home_demo_tone_button">تجربة بنغمة صوتية جاهزة</string>
+    <string name="home_empty_title">لا توجد ملفات مختارة بعد</string>
+    <string name="home_empty_subtitle">اضغط على «تصفح ملفات الهاتف» لاختيار ملف MP3 أو صوتي من جهازك، أو أنشئ نغمة جاهزة للتجربة الفورية</string>
+
+    <!-- Editor / Trimmer -->
+    <string name="editor_drag_hint">اسحب المقابض بالإصبع لتحديد القص</string>
+    <string name="editor_trimmed_duration_label">مقدار المقطع المقطوع</string>
+    <string name="editor_estimated_size_label">الحجم التقديري</string>
+    <string name="editor_start_sec_label">بداية القص (ثانية)</string>
+    <string name="editor_end_sec_label">نهاية القص (ثانية)</string>
+    <string name="editor_play">تشغيل</string>
+    <string name="editor_pause">إيقاف</string>
+    <string name="editor_save">حفظ</string>
+
+    <!-- Save Quality -->
+    <string name="quality_header_title">خيارات جودة الحفظ</string>
+    <string name="quality_section_title">اختر جودة الصوت</string>
+    <string name="quality_section_subtitle">حدد الدقة المناسبة لحفظ النغمة في هاتفك</string>
+    <string name="quality_high_title">حفظ بجودة عالية</string>
+    <string name="quality_high_badge">جودة عالية</string>
+    <string name="quality_high_desc">320 kbps • نقاء صوت فائق</string>
+    <string name="quality_medium_title">جودة متوسطة</string>
+    <string name="quality_medium_desc">192 kbps • توازن مثالي</string>
+    <string name="quality_standard_title">جودة عادية</string>
+    <string name="quality_standard_desc">128 kbps • حجم أصغر</string>
+    <string name="quality_save_cta">حفظ الملف الصوتي</string>
+    <string name="quality_saving_progress">جاري قص وحفظ الملف الصوتي…</string>
+
+    <!-- Saved Ringtones -->
+    <string name="saved_header_title">النغمات المحفوظة</string>
+    <string name="saved_header_subtitle">جاهزة للتعيين على هاتفك</string>
+    <string name="saved_set_ringtone">تعيين كنغمة رنين</string>
+    <string name="saved_set_notification">تعيين كإشعار</string>
+    <string name="saved_history_title">سجل النغمات السابقه</string>
+    <string name="saved_new_cut_cta">قص نغمة جديدة</string>
+    <string name="saved_empty_subtitle">لم يتم حفظ أي نغمة مقطوعة حتى الآن</string>
+
+    <!-- Exit Dialog -->
+    <string name="exit_dialog_title">تأكيد الخروج</string>
+    <string name="exit_dialog_message">هل أنت متأكد من رغبتك في الخروج من تطبيق قص النغمات؟</string>
+    <string name="exit_dialog_stay">بقاء</string>
+    <string name="exit_dialog_confirm">خروج</string>
+
+    <!-- Permissions / Content Descriptions -->
+    <string name="cd_back">رجوع</string>
+    <string name="cd_exit_app">خروج من التطبيق</string>
+    <string name="cd_play_pause">تشغيل أو إيقاف</string>
+    <string name="cd_app_logo">شعار قص النغمات</string>
+    <string name="cd_delete_ringtone">حذف النغمة</string>
+    <string name="write_settings_title">إذن تعديل إعدادات النظام</string>
+    <string name="write_settings_message">لتعيين النغمة المقطوعة كنغمة رنين أو إشعار افتراضية، يرجى تفعيل إذن تعديل إعدادات النظام للتطبيق.</string>
+    <string name="write_settings_grant">فتح الإعدادات</string>
+    <string name="cancel">إلغاء</string>
+</resources>

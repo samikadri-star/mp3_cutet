@@ -1,0 +1,6 @@
+{
+  "name": "قص النغمات",
+  "description": "تطبيق عصري لقص النغمات والملفات الصوتية بدقة بالثواني وحفظها بجودة عالية",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

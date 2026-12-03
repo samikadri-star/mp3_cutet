@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <files-path
+        name="ringtones_internal"
+        path="ringtones/" />
+    <external-files-path
+        name="ringtones_external"
+        path="Ringtones/" />
+</paths>
